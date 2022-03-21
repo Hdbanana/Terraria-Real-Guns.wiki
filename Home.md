@@ -5,3 +5,6 @@ Welcome to the Terraria-Real-Guns wiki!
 * FG42 - 1942
 * MP5A3 - 1966
 * M134 - 1960
+* Glock 34 - 1998
+* Chauchat - 1907
+* Martini Henry - 1870
