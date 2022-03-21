@@ -1,5 +1,7 @@
 Welcome to the Terraria-Real-Guns wiki!
 
+For any questions, comments, or suggestions please contact me on discord: Hdbanana#9823
+
 # List of Firearms
 
 * [FG42](https://github.com/Hdbanana/Terraria-Real-Guns/wiki/FG42) - 1942
