@@ -1,8 +1,8 @@
 # base Stats
 
 * 275 damage
-* 28% critical strike
-* snail speed
+* 24% base critical strike
+* 75 use time
 * 8 knockback
 * 10 rarity
 * 45 gold value
